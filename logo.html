@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUDACEÉ — Logo Studies</title>
+  <meta name="description" content="Five wordmark directions for AUDACEÉ — a calligraphic initial paired with an editorial serif." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;1,400&family=Great+Vibes&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&family=Tangerine:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="/assets/main-B_dgMLfi.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DRidm5gl.css">
+</head>
+<body class="bg-background text-on-background antialiased">
+
+  <!-- Announcement Bar -->
+  <div class="bg-primary text-on-primary w-full py-2 relative z-[60]" data-announcement-bar>
+    <div class="overflow-hidden max-w-container-max mx-auto">
+      <div class="announcement-track" data-announcement>
+        <div class="announcement-slide"><p class="font-ui-label text-ui-label uppercase tracking-[0.2em] text-on-primary text-center m-0">Introducing Chapter I — Shop Now</p></div>
+        <div class="announcement-slide"><p class="font-ui-label text-ui-label uppercase tracking-[0.2em] text-on-primary text-center m-0">Free Shipping on Orders Over $200</p></div>
+        <div class="announcement-slide"><p class="font-ui-label text-ui-label uppercase tracking-[0.2em] text-on-primary text-center m-0">Individually Crafted for the Bold // Made-to-Order</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 w-full z-50">
+    <div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto">
+      <button class="md:hidden icon-btn text-primary hover:opacity-70 transition-opacity" data-open="mobile-menu" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="nav-link font-ui-label text-ui-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="new-in.html">Shop</a>
+        <a class="nav-link font-ui-label text-ui-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="new-in.html">New In</a>
+        <a class="nav-link font-ui-label text-ui-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="our-story.html">Our Story</a>
+        <a class="nav-link font-ui-label text-ui-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+      </nav>
+      <a class="brand-logo wordmark text-primary" href="index.html"><span class="wm-a">A</span>udaceé</a>
+      <div class="flex items-center gap-4">
+        <button class="icon-btn text-primary hover:opacity-70 transition-opacity" aria-label="Search"><span class="material-symbols-outlined">search</span></button>
+        <button class="icon-btn text-primary hover:opacity-70 transition-opacity hidden md:block" aria-label="Account"><span class="material-symbols-outlined">person</span></button>
+        <button class="icon-btn text-primary hover:opacity-70 transition-opacity relative" aria-label="Bag">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span data-cart-badge class="hidden absolute -top-1 -right-2 bg-primary text-on-primary text-[10px] leading-none w-4 h-4 flex items-center justify-center font-ui-label">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Intro -->
+    <section class="px-gutter pt-20 pb-12 max-w-container-max mx-auto text-center">
+      <span class="eyebrow">Logo Studies</span>
+      <h1 class="font-display-xl text-display-xl mt-4 mb-4">The Wordmark</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+        Five directions for the AUDACEÉ logo — a calligraphic initial paired with an editorial serif.
+        Select any option to preview it live in the header above. Currently shown: <span class="text-primary" data-choice>Maison</span>.
+      </p>
+    </section>
+
+    <!-- Options (rendered by script) -->
+    <section class="max-w-container-max mx-auto px-gutter pb-section-padding">
+      <div data-options></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-surface-container border-t border-outline-variant">
+    <div class="max-w-container-max mx-auto px-gutter py-section-padding text-center">
+      <h2 class="wordmark text-primary mb-4"><span class="wm-a">A</span>udaceé</h2>
+      <p class="eyebrow">Individually crafted for the bold</p>
+    </div>
+  </footer>
+
+  <script>
+    // Logo chooser — renders 5 options and live-applies the choice to the header wordmark.
+    const OPTIONS = [
+      { id: 1, name: 'Maison',     aFont: "'Pinyon Script', cursive",   restFont: "'Cormorant Garamond', serif", aSize: 1.3 },
+      { id: 2, name: 'Atelier',    aFont: "'Tangerine', cursive",        restFont: "'Playfair Display', serif",   aSize: 1.7 },
+      { id: 3, name: 'Parisienne', aFont: "'Parisienne', cursive",       restFont: "'Cormorant Garamond', serif", aSize: 1.4 },
+      { id: 4, name: 'Grandeur',   aFont: "'Great Vibes', cursive",      restFont: "'EB Garamond', serif",        aSize: 1.3 },
+      { id: 5, name: 'Signature',  aFont: "'Allura', cursive",           restFont: "'Allura', cursive",           aSize: 1, full: true },
+    ];
+    const fName = (f) => f.match(/'([^']+)'/)[1];
+    const mark = (o) => {
+      if (o.full) return `<span style="font-family:${o.aFont};font-weight:400">Audaceé</span>`;
+      const a = `font-family:${o.aFont};font-size:${o.aSize}em;font-style:normal;font-weight:400;line-height:0.8`;
+      return `<span style="${a}">A</span><span style="font-family:${o.restFont};font-style:italic;font-weight:500">udaceé</span>`;
+    };
+    const label = (o) => o.full ? `${fName(o.aFont)} — full script` : `${fName(o.aFont)} (A) · ${fName(o.restFont)} Italic`;
+    const pad = (n) => String(n).padStart(2, '0');
+
+    function render() {
+      document.querySelector('[data-options]').innerHTML = OPTIONS.map((o) => `
+        <article class="option grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center py-12 md:py-14 border-t border-outline-variant" data-option="${o.id}">
+          <div class="md:col-span-3 flex flex-col gap-1">
+            <span class="eyebrow">${pad(o.id)} — ${o.name}</span>
+            <p class="font-body-md text-body-md text-on-surface-variant">${label(o)}</p>
+          </div>
+          <div class="md:col-span-7 text-center">
+            <span class="option-mark text-[4rem] md:text-[6rem]">${mark(o)}</span>
+          </div>
+          <div class="md:col-span-2 md:text-right">
+            <button class="btn-outline" data-select="${o.id}">Select</button>
+          </div>
+        </article>`).join('');
+    }
+
+    function apply(id) {
+      const o = OPTIONS.find((x) => x.id === id);
+      if (!o) return;
+      const wm = document.querySelector('.site-header .wordmark');
+      const a = wm && wm.querySelector('.wm-a');
+      if (wm) { wm.style.fontFamily = o.restFont; wm.style.fontStyle = o.full ? 'normal' : 'italic'; }
+      if (a) { a.style.fontFamily = o.aFont; a.style.fontSize = o.aSize + 'em'; a.style.fontStyle = 'normal'; }
+      document.querySelectorAll('.option').forEach((el) => el.classList.toggle('is-selected', Number(el.dataset.option) === id));
+      const choice = document.querySelector('[data-choice]');
+      if (choice) choice.textContent = o.name;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      render();
+      document.querySelector('[data-options]').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-select]');
+        if (b) apply(Number(b.dataset.select));
+      });
+    });
+  </script>
+</body>
+</html>
